@@ -1,0 +1,61 @@
+=================================================================
+QUESTION 1 (CO1): SYSTEM PROFILE & LINUX COMMAND OUTPUTS
+Student: Kartik Kandpal | Branch: B.Tech. CSE (Robotics & AI)
+Timestamp: Mon Dec  7 14:58:32 UTC 2026
+=================================================================
+
+[1] KERNEL & OS RELEASE (uname -a && lsb_release -a)
+-----------------------------------------------------------------
+Linux DESKTOP-DP3E4SQ 6.18.33.2-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Thu Jun 18 21:54:43 UTC 2026 x86_64 GNU/Linux
+Distributor ID:	Ubuntu
+Description:	Ubuntu 26.04.1 LTS
+Release:	26.04
+Codename:	resolute
+
+[2] HOST & UPTIME (hostname && uptime)
+-----------------------------------------------------------------
+DESKTOP-DP3E4SQ
+ 14:58:32 up 6 min,  1 user,  load average: 0.04, 0.02, 0.00
+
+[3] CPU & MEMORY TELEMETRY (lscpu && free -h)
+-----------------------------------------------------------------
+Architecture:                            x86_64
+CPU(s):                                  8
+Model name:                              11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz
+NUMA node0 CPU(s):                       0-7
+               total        used        free      shared  buff/cache   available
+Mem:           3.7Gi       526Mi       2.7Gi       3.5Mi       626Mi       3.2Gi
+Swap:          1.0Gi          0B       1.0Gi
+
+[4] FILESYSTEM DISK USAGE (df -h /)
+-----------------------------------------------------------------
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdd       1007G  1.4G  955G   1% /
+
+[5] PORTFOLIO DIRECTORY STRUCTURE & PERMISSIONS (ls -la ..)
+-----------------------------------------------------------------
+total 0
+drwxrwxrwx 1 kartikkandpal kartikkandpal 4096 Dec  7 14:57 .
+drwxrwxrwx 1 kartikkandpal kartikkandpal 4096 Dec  7 14:53 ..
+drwxrwxrwx 1 kartikkandpal kartikkandpal 4096 Dec  7 14:43 .git
+-rwxrwxrwx 1 kartikkandpal kartikkandpal   66 Dec  7 14:42 .gitattributes
+drwxrwxrwx 1 kartikkandpal kartikkandpal 4096 Dec  7 14:57 API
+drwxrwxrwx 1 kartikkandpal kartikkandpal 4096 Dec  7 14:57 Linux
+drwxrwxrwx 1 kartikkandpal kartikkandpal 4096 Dec  7 14:57 Portfolio
+-rwxrwxrwx 1 kartikkandpal kartikkandpal   35 Dec  7 14:42 README.md
+drwxrwxrwx 1 kartikkandpal kartikkandpal 4096 Dec  7 14:57 Screenshots
+drwxrwxrwx 1 kartikkandpal kartikkandpal 4096 Dec  7 14:57 ShellScripts
+
+[6] ACTIVE PROCESSES SNAPSHOT (ps aux --sort=-%mem | head -n 6)
+-----------------------------------------------------------------
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root         242  0.0  0.8 123460 32692 ?        Ssl  14:52   0:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+root         135  0.0  0.7  44096 29936 ?        Ss   14:52   0:00 /usr/bin/python3 /usr/bin/networkd-dispatcher --run-startup-triggers
+root          46  0.0  0.4  50424 16888 ?        S<s  14:52   0:00 /usr/lib/systemd/systemd-journald
+root           1  0.2  0.3  24416 15480 ?        Ss   14:52   0:00 /sbin/init
+root         155  0.0  0.3 1792300 15204 ?       Ssl  14:52   0:00 /usr/libexec/wsl-pro-service
+
+[7] NETWORK INTERFACES (ip -brief addr)
+-----------------------------------------------------------------
+lo               UNKNOWN        127.0.0.1/8 10.255.255.254/32 ::1/128 
+eth0             UP             192.168.197.130/20 fe80::215:5dff:fe67:1707/64 

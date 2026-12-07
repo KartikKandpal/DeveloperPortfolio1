@@ -4,7 +4,7 @@
 **Program:** B.Tech. CSE (Robotics & AI) - K.R. Mangalam University
 
 ## Semester 1: Developer Ecosystem (Completed)
-- Linux CLI, file permissions, process telemetry, and Bash shell scripting.
+- Linux CLI, permissions, process telemetry, and Bash shell scripting.
 - Git workflows, GitHub repositories, REST APIs, and JSON parsing in Python.
 
 ## Semester 2: OOP & Data Structures (Jan - May 2027)

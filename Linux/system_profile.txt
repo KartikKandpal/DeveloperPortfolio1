@@ -1,10 +1,11 @@
 =================================================================
 QUESTION 1 (CO1): SYSTEM PROFILE & LINUX COMMAND OUTPUTS
-Student: Kartik Kandpal | Branch: B.Tech. CSE (Robotics & AI)
-Timestamp: Mon Dec  7 14:58:32 UTC 2026
+Student Name : Kartik Kandpal
+Program      : B.Tech. CSE (Robotics & AI) — K.R. Mangalam University
+Date & Time  : Mon Dec  7 15:01:48 UTC 2026
 =================================================================
 
-[1] KERNEL & OS RELEASE (uname -a && lsb_release -a)
+[1] KERNEL & OS VERSION ($ uname -a && lsb_release -a)
 -----------------------------------------------------------------
 Linux DESKTOP-DP3E4SQ 6.18.33.2-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Thu Jun 18 21:54:43 UTC 2026 x86_64 GNU/Linux
 Distributor ID:	Ubuntu
@@ -12,50 +13,55 @@ Description:	Ubuntu 26.04.1 LTS
 Release:	26.04
 Codename:	resolute
 
-[2] HOST & UPTIME (hostname && uptime)
+[2] HOST & UPTIME ($ hostname && uptime)
 -----------------------------------------------------------------
 DESKTOP-DP3E4SQ
- 14:58:32 up 6 min,  1 user,  load average: 0.04, 0.02, 0.00
+ 15:01:48 up 9 min,  1 user,  load average: 0.03, 0.02, 0.00
 
-[3] CPU & MEMORY TELEMETRY (lscpu && free -h)
+[3] CPU & MEMORY USAGE ($ lscpu && free -h)
 -----------------------------------------------------------------
 Architecture:                            x86_64
 CPU(s):                                  8
 Model name:                              11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz
 NUMA node0 CPU(s):                       0-7
                total        used        free      shared  buff/cache   available
-Mem:           3.7Gi       526Mi       2.7Gi       3.5Mi       626Mi       3.2Gi
+Mem:           3.7Gi       533Mi       2.7Gi       3.5Mi       626Mi       3.2Gi
 Swap:          1.0Gi          0B       1.0Gi
 
-[4] FILESYSTEM DISK USAGE (df -h /)
+[4] DISK SPACE UTILIZATION ($ df -h /)
 -----------------------------------------------------------------
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sdd       1007G  1.4G  955G   1% /
 
-[5] PORTFOLIO DIRECTORY STRUCTURE & PERMISSIONS (ls -la ..)
+[5] DIRECTORY STRUCTURE & PERMISSIONS ($ ls -la ..)
 -----------------------------------------------------------------
-total 0
-drwxrwxrwx 1 kartikkandpal kartikkandpal 4096 Dec  7 14:57 .
-drwxrwxrwx 1 kartikkandpal kartikkandpal 4096 Dec  7 14:53 ..
-drwxrwxrwx 1 kartikkandpal kartikkandpal 4096 Dec  7 14:43 .git
--rwxrwxrwx 1 kartikkandpal kartikkandpal   66 Dec  7 14:42 .gitattributes
-drwxrwxrwx 1 kartikkandpal kartikkandpal 4096 Dec  7 14:57 API
-drwxrwxrwx 1 kartikkandpal kartikkandpal 4096 Dec  7 14:57 Linux
-drwxrwxrwx 1 kartikkandpal kartikkandpal 4096 Dec  7 14:57 Portfolio
--rwxrwxrwx 1 kartikkandpal kartikkandpal   35 Dec  7 14:42 README.md
-drwxrwxrwx 1 kartikkandpal kartikkandpal 4096 Dec  7 14:57 Screenshots
-drwxrwxrwx 1 kartikkandpal kartikkandpal 4096 Dec  7 14:57 ShellScripts
+total 60
+drwxr-x--- 10 kartikkandpal kartikkandpal 4096 Dec  7 14:52 .
+drwxr-xr-x  3 root          root          4096 Dec  7 14:37 ..
+-rw-------  1 kartikkandpal kartikkandpal 4680 Dec  7 15:01 .bash_history
+-rw-r--r--  1 kartikkandpal kartikkandpal  220 Dec  7 14:37 .bash_logout
+-rw-r--r--  1 kartikkandpal kartikkandpal 3771 Dec  7 14:37 .bashrc
+drwxr-x---  4 kartikkandpal kartikkandpal 4096 Dec  7 14:38 .cache
+drwxr-x---  3 kartikkandpal kartikkandpal 4096 Dec  7 14:38 .config
+drwxr-xr-x  6 kartikkandpal kartikkandpal 4096 Dec  7 14:45 .git
+-rw-rw-r--  1 kartikkandpal kartikkandpal    0 Dec  7 14:38 .motd_shown
+-rw-r--r--  1 kartikkandpal kartikkandpal  807 Dec  7 14:37 .profile
+drwxr-xr-x  2 kartikkandpal kartikkandpal 4096 Dec  7 14:52 API
+drwxr-xr-x  2 kartikkandpal kartikkandpal 4096 Dec  7 15:01 Linux
+drwxr-xr-x  2 kartikkandpal kartikkandpal 4096 Dec  7 14:52 Portfolio
+drwxr-xr-x  2 kartikkandpal kartikkandpal 4096 Dec  7 14:52 Screenshots
+drwxr-xr-x  2 kartikkandpal kartikkandpal 4096 Dec  7 14:52 ShellScripts
 
-[6] ACTIVE PROCESSES SNAPSHOT (ps aux --sort=-%mem | head -n 6)
+[6] TOP RUNNING PROCESSES ($ ps aux --sort=-%mem | head -n 6)
 -----------------------------------------------------------------
 USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
 root         242  0.0  0.8 123460 32692 ?        Ssl  14:52   0:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
 root         135  0.0  0.7  44096 29936 ?        Ss   14:52   0:00 /usr/bin/python3 /usr/bin/networkd-dispatcher --run-startup-triggers
-root          46  0.0  0.4  50424 16888 ?        S<s  14:52   0:00 /usr/lib/systemd/systemd-journald
-root           1  0.2  0.3  24416 15480 ?        Ss   14:52   0:00 /sbin/init
+root          46  0.0  0.4  50424 16896 ?        S<s  14:52   0:00 /usr/lib/systemd/systemd-journald
+root           1  0.1  0.3  24416 15480 ?        Ss   14:52   0:00 /sbin/init
 root         155  0.0  0.3 1792300 15204 ?       Ssl  14:52   0:00 /usr/libexec/wsl-pro-service
 
-[7] NETWORK INTERFACES (ip -brief addr)
+[7] NETWORK INTERFACES ($ ip -brief addr)
 -----------------------------------------------------------------
 lo               UNKNOWN        127.0.0.1/8 10.255.255.254/32 ::1/128 
 eth0             UP             192.168.197.130/20 fe80::215:5dff:fe67:1707/64 

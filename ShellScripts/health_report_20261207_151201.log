@@ -1,0 +1,16 @@
+=================================================
+SYSTEM HEALTH CHECK REPORT (Q2 - CO2)
+Author   : Kartik Kandpal
+Date     : Mon Dec  7 15:12:01 UTC 2026
+Hostname : DESKTOP-DP3E4SQ
+Uptime   : up 20 minutes
+=================================================
+
+--- Memory Usage ---
+               total        used        free      shared  buff/cache   available
+Mem:           3.7Gi       532Mi       3.2Gi       3.5Mi       183Mi       3.2Gi
+Swap:          1.0Gi          0B       1.0Gi
+
+--- Disk Usage Check ---
+Root Partition Usage: 1%
+[OK] Disk usage is within normal limits.

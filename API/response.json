@@ -1,0 +1,14 @@
+{
+    "author": "Kartik Kandpal",
+    "fetched_at_utc": "2026-12-07T16:00:43.352908+00:00",
+    "http_status": 200,
+    "endpoint": "https://jsonplaceholder.typicode.com/users/1",
+    "user_summary": {
+        "id": 1,
+        "name": "Leanne Graham",
+        "username": "Bret",
+        "email": "Sincere@april.biz",
+        "city": "Gwenborough",
+        "company": "Romaguera-Crona"
+    }
+}
